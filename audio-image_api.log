@@ -1,0 +1,52 @@
+2026-03-15 09:11:24.099 | INFO     | audio-image_api:analyse_speech_to_t:209 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:11:24.099 | INFO     | audio-image_api:analyse_speech_to_t:210 - Type de fichier: <class 'type'>
+2026-03-15 09:11:25.145 | INFO     | audio-image_api:analyse_speech_to_t:218 - Résultats de la conversion: un chien dans une basse cours
+2026-03-15 09:14:21.925 | INFO     | audio-image_api:generate_image:416 - terminason APi, reception du prompt à convertir: une vague de poussins
+2026-03-15 09:14:21.926 | INFO     | audio-image_api:generate_image_from_french2:273 - fonction henerate_image, prompt reçu: une vague de poussins
+2026-03-15 09:25:18.716 | INFO     | audio-image_api:analyse_speech_to_t:209 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:25:18.717 | INFO     | audio-image_api:analyse_speech_to_t:210 - Type de fichier: <class 'type'>
+2026-03-15 09:25:19.678 | INFO     | audio-image_api:analyse_speech_to_t:218 - Résultats de la conversion: un bébé labrador sous un abe
+2026-03-15 09:25:33.271 | INFO     | audio-image_api:analyse_speech_to_t:209 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:25:33.271 | INFO     | audio-image_api:analyse_speech_to_t:210 - Type de fichier: <class 'type'>
+2026-03-15 09:25:33.937 | INFO     | audio-image_api:analyse_speech_to_t:218 - Résultats de la conversion: un bébé labrador sous un abe
+2026-03-15 09:26:02.448 | INFO     | audio-image_api:analyse_speech_to_t:209 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:26:02.448 | INFO     | audio-image_api:analyse_speech_to_t:210 - Type de fichier: <class 'type'>
+2026-03-15 09:26:03.141 | INFO     | audio-image_api:analyse_speech_to_t:218 - Résultats de la conversion: un bébé labrador sous un abe
+2026-03-15 09:28:06.002 | INFO     | audio-image_api:analyse_speech_to_t:209 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:28:06.003 | INFO     | audio-image_api:analyse_speech_to_t:210 - Type de fichier: <class 'type'>
+2026-03-15 09:28:07.008 | INFO     | audio-image_api:analyse_speech_to_t:218 - Résultats de la conversion: un bébé labrador sous un abe
+2026-03-15 09:28:08.082 | INFO     | audio-image_api:generate_image:425 - terminaison API, réception du prompt à convertir: 'un bébé labrador sous un arbre'
+2026-03-15 09:28:08.082 | INFO     | audio-image_api:generate_image_from_french2:273 - fonction generate_image, prompt reçu: un bébé labrador sous un arbre
+2026-03-15 09:33:55.846 | INFO     | audio-image_api:analyse_speech_to_t:209 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:33:55.847 | INFO     | audio-image_api:analyse_speech_to_t:210 - Type de fichier: <class 'type'>
+2026-03-15 09:33:56.626 | INFO     | audio-image_api:analyse_speech_to_t:218 - Résultats de la conversion: un bébé labrador sous un arme
+2026-03-15 09:34:05.031 | INFO     | audio-image_api:analyse_speech_to_t:209 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:34:05.031 | INFO     | audio-image_api:analyse_speech_to_t:210 - Type de fichier: <class 'type'>
+2026-03-15 09:34:05.669 | INFO     | audio-image_api:analyse_speech_to_t:218 - Résultats de la conversion: un bébé labrador sous un arme
+2026-03-15 09:34:09.586 | INFO     | audio-image_api:analyse_speech_to_t:209 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:34:09.586 | INFO     | audio-image_api:analyse_speech_to_t:210 - Type de fichier: <class 'type'>
+2026-03-15 09:34:10.212 | INFO     | audio-image_api:analyse_speech_to_t:218 - Résultats de la conversion: un bébé labrador sous un arme
+2026-03-15 09:34:11.309 | INFO     | audio-image_api:generate_image:425 - terminaison API, réception du prompt à convertir: 'un bébé labrador sous un arbre'
+2026-03-15 09:34:11.310 | INFO     | audio-image_api:generate_image_from_french2:273 - fonction generate_image, prompt reçu: un bébé labrador sous un arbre
+2026-03-15 09:39:57.872 | INFO     | audio-image_api:analyse_speech_to_t:143 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:39:57.873 | INFO     | audio-image_api:analyse_speech_to_t:144 - Type de fichier: <class 'type'>
+2026-03-15 09:39:58.661 | INFO     | audio-image_api:analyse_speech_to_t:152 - Résultats de la conversion: un cienc
+2026-03-15 09:40:08.024 | INFO     | audio-image_api:analyse_speech_to_t:143 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:40:08.025 | INFO     | audio-image_api:analyse_speech_to_t:144 - Type de fichier: <class 'type'>
+2026-03-15 09:40:08.607 | INFO     | audio-image_api:analyse_speech_to_t:152 - Résultats de la conversion: un cienc
+2026-03-15 09:40:10.961 | INFO     | audio-image_api:analyse_speech_to_t:143 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:40:10.961 | INFO     | audio-image_api:analyse_speech_to_t:144 - Type de fichier: <class 'type'>
+2026-03-15 09:40:11.528 | INFO     | audio-image_api:analyse_speech_to_t:152 - Résultats de la conversion: un cienc
+2026-03-15 09:40:12.614 | INFO     | audio-image_api:generate_image:303 - terminaison API, réception du prompt à convertir: 'un chien'
+2026-03-15 09:40:12.614 | INFO     | audio-image_api:generate_image_from_french2:207 - fonction generate_image, prompt reçu: un chien
+2026-03-15 09:45:08.856 | INFO     | audio-image_api:analyse_speech_to_t:113 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:45:08.857 | INFO     | audio-image_api:analyse_speech_to_t:114 - Type de fichier: <class 'type'>
+2026-03-15 09:45:09.518 | INFO     | audio-image_api:analyse_speech_to_t:122 - Résultats de la conversion: un cheval jone
+2026-03-15 09:45:16.913 | INFO     | audio-image_api:analyse_speech_to_t:113 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:45:16.914 | INFO     | audio-image_api:analyse_speech_to_t:114 - Type de fichier: <class 'type'>
+2026-03-15 09:45:17.354 | INFO     | audio-image_api:analyse_speech_to_t:122 - Résultats de la conversion: un cheval jone
+2026-03-15 09:45:20.138 | INFO     | audio-image_api:analyse_speech_to_t:113 - Analyse de l'audio: <class 'fastapi.datastructures.UploadFile'>
+2026-03-15 09:45:20.139 | INFO     | audio-image_api:analyse_speech_to_t:114 - Type de fichier: <class 'type'>
+2026-03-15 09:45:20.584 | INFO     | audio-image_api:analyse_speech_to_t:122 - Résultats de la conversion: un cheval jone
+2026-03-15 09:45:21.694 | INFO     | audio-image_api:generate_image:273 - terminaison API, réception du prompt à convertir: 'un cheval jaune'
+2026-03-15 09:45:21.695 | INFO     | audio-image_api:generate_image_from_french2:177 - fonction generate_image, prompt reçu: un cheval jaune

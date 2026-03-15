@@ -1,0 +1,8 @@
+2026-03-11 10:05:04.068 | ERROR    | __main__:add_citation:22 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_sentiment/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-11 10:06:28.210 | INFO     | __main__:add_citation:17 - <Response [200]>
+2026-03-11 10:06:28.213 | INFO     | __main__:<module>:80 - Résultats affichés: {'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/

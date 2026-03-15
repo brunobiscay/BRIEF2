@@ -1,0 +1,283 @@
+2026-03-11 10:05:04.068 | ERROR    | __main__:add_citation:22 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_sentiment/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-11 10:05:04.068 | ERROR    | __main__:add_citation:22 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_sentiment/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-11 10:05:04.068 | ERROR    | __main__:add_citation:22 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_sentiment/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-11 10:05:04.068 | ERROR    | __main__:add_citation:22 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_sentiment/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-11 10:06:28.210 | INFO     | __main__:add_citation:17 - <Response [200]>
+2026-03-11 10:06:28.210 | INFO     | __main__:add_citation:17 - <Response [200]>
+2026-03-11 10:06:28.210 | INFO     | __main__:add_citation:17 - <Response [200]>
+2026-03-11 10:06:28.210 | INFO     | __main__:add_citation:17 - <Response [200]>
+2026-03-11 10:06:28.210 | INFO     | __main__:add_citation:17 - <Response [200]>
+2026-03-11 10:06:28.210 | INFO     | __main__:add_citation:17 - <Response [200]>
+2026-03-11 10:06:28.213 | INFO     | __main__:<module>:80 - Résultats affichés: {'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}
+2026-03-11 10:06:28.213 | INFO     | __main__:<module>:80 - Résultats affichés: {'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}
+2026-03-11 10:06:28.213 | INFO     | __main__:<module>:80 - Résultats affichés: {'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}
+2026-03-11 10:06:28.213 | INFO     | __main__:<module>:80 - Résultats affichés: {'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}
+2026-03-11 10:06:28.213 | INFO     | __main__:<module>:80 - Résultats affichés: {'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}
+2026-03-11 10:06:28.213 | INFO     | __main__:<module>:80 - Résultats affichés: {'neg': 0.0, 'neu': 1.0, 'pos': 0.0, 'compound': 0.0}
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:39:06.046 | ERROR    | __main__:convert_audio:47 - Une erreur est survenue: name 'citation' is not defined
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:54:08.505 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000//analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 10:55:42.226 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 11:00:28.832 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:31:58.352 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:57:48.641 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:57:48.641 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:57:48.641 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 12:57:48.641 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 13:03:07.181 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : No connection adapters were found for 'UploadedFile(file_id=\'5750e50b-9eea-486e-84e0-303bb708eef1\', name=\'2026-03-11T12-03_audio.wav\', type=\'audio/wav\', size=108636, _file_urls=file_id: "5750e50b-9eea-486e-84e0-303bb708eef1"\nupload_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\ndelete_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\n)/analyse_speech-to-text/'
+2026-03-11 13:03:07.181 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : No connection adapters were found for 'UploadedFile(file_id=\'5750e50b-9eea-486e-84e0-303bb708eef1\', name=\'2026-03-11T12-03_audio.wav\', type=\'audio/wav\', size=108636, _file_urls=file_id: "5750e50b-9eea-486e-84e0-303bb708eef1"\nupload_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\ndelete_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\n)/analyse_speech-to-text/'
+2026-03-11 13:03:07.181 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : No connection adapters were found for 'UploadedFile(file_id=\'5750e50b-9eea-486e-84e0-303bb708eef1\', name=\'2026-03-11T12-03_audio.wav\', type=\'audio/wav\', size=108636, _file_urls=file_id: "5750e50b-9eea-486e-84e0-303bb708eef1"\nupload_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\ndelete_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\n)/analyse_speech-to-text/'
+2026-03-11 13:03:07.181 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : No connection adapters were found for 'UploadedFile(file_id=\'5750e50b-9eea-486e-84e0-303bb708eef1\', name=\'2026-03-11T12-03_audio.wav\', type=\'audio/wav\', size=108636, _file_urls=file_id: "5750e50b-9eea-486e-84e0-303bb708eef1"\nupload_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\ndelete_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\n)/analyse_speech-to-text/'
+2026-03-11 13:03:07.181 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : No connection adapters were found for 'UploadedFile(file_id=\'5750e50b-9eea-486e-84e0-303bb708eef1\', name=\'2026-03-11T12-03_audio.wav\', type=\'audio/wav\', size=108636, _file_urls=file_id: "5750e50b-9eea-486e-84e0-303bb708eef1"\nupload_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\ndelete_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\n)/analyse_speech-to-text/'
+2026-03-11 13:03:07.181 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : No connection adapters were found for 'UploadedFile(file_id=\'5750e50b-9eea-486e-84e0-303bb708eef1\', name=\'2026-03-11T12-03_audio.wav\', type=\'audio/wav\', size=108636, _file_urls=file_id: "5750e50b-9eea-486e-84e0-303bb708eef1"\nupload_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\ndelete_url: "/_stcore/upload_file/0490d9cd-fff7-44fd-9a3d-8bebb667ccd3/5750e50b-9eea-486e-84e0-303bb708eef1"\n)/analyse_speech-to-text/'
+2026-03-11 13:28:43.270 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 13:28:43.270 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 13:28:43.270 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 20:01:05.275 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 20:01:05.275 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 20:01:05.275 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 20:01:05.275 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:23:41.834 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:23:41.834 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:23:41.834 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:23:41.834 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:23:41.834 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:23:41.834 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:23:41.834 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:26:39.775 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:26:39.775 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:26:39.775 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:26:39.775 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:26:39.775 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:26:39.775 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:26:39.775 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 21:26:39.775 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 22:29:57.857 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_speech-to-text/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-11 22:29:57.857 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_speech-to-text/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-11 22:29:57.857 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_speech-to-text/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-11 22:31:12.193 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 22:31:12.193 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 22:31:12.193 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 22:31:12.193 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 22:31:12.193 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 23:03:21.055 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 23:03:21.055 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 23:03:21.055 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 23:03:21.055 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 23:03:21.055 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 23:03:21.055 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 23:03:21.055 | ERROR    | __main__:convert_audio:40 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-11 23:06:31.840 | ERROR    | __main__:convert_audio:45 - Une erreur est survenue: `tell()` is not a valid Streamlit command.
+2026-03-12 08:44:50.592 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_speech-to-text/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-12 08:44:50.592 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_speech-to-text/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-12 08:44:50.592 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : HTTPConnectionPool(host='127.0.0.1', port=9000): Max retries exceeded with url: /analyse_speech-to-text/ (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=9000): Failed to establish a new connection: [WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée"))
+2026-03-12 08:46:35.369 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 08:46:35.369 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 08:46:35.369 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 08:46:35.369 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 10:55:21.465 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 10:55:21.465 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 10:55:21.465 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:11:14.178 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:11:14.178 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:11:14.178 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:11:14.178 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:11:14.178 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:11:14.178 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:11:14.178 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:11:14.178 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-12 11:18:09.159 | ERROR    | __main__:speech_to_text_api:43 - Erreur de connexion à l'API : 422 Client Error: Unprocessable Content for url: http://127.0.0.1:9000/analyse_speech-to-text/
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:04:53.122 | INFO     | __main__:<module>:143 - Payload passé à l'API /generate_imagz: {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:11:26.248 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un chien dans une basse-cour'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:26:04.252 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:35:58.879 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un bébé labrador sous un arbre'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:41:40.799 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un chien'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
+2026-03-15 09:46:51.695 | INFO     | __main__:<module>:145 - POST /generate_image payload = {'prompt_en_francais': 'un cheval jaune'}
